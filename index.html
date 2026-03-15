@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Updated Gun Model</title>
+    <style>
+        /* Styles for the gun model and visibility adjustments */
+        #gun-model {
+            position: absolute;
+            bottom: 20%; /* Adjusted based on new position */
+            right: 10%;  /* Adjusted based on new position */
+            transform: scale(1.5); /* Adjusted scale for visibility */
+        }
+        #barrel {
+            width: 0.08em; /* Diameter */
+            height: 0.35em; /* Length */
+            background: linear-gradient(to top, #999, #fff); /* Emissive material effect */
+            box-shadow: 0 0 10px #ffcc00; /* Bright emissive material */
+        }
+        #slide {
+            width: 0.2em; /* New width */
+            height: 0.25em;
+            transform: scale(1.2);
+        }
+        #handle {
+            width: 0.15em;
+            height: 0.6em;
+            depth: 0.25em;
+        }
+    </style>
+</head>
+<body>
+    <div id="gun-model">
+        <div id="barrel"></div>
+        <div id="slide"></div>
+        <div id="handle"></div>
+        <div id="flashlight" style="position: absolute; top: 10%; left: 5%; transform: rotate(0deg);"></div>
+    </div>
+</body>
+</html>
